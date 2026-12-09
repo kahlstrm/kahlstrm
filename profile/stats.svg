@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kalle Ahlstr&#246;m&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 8, Total Commits  (last year) : 1560, Total PRs: 420, Total Issues: 35, Contributed to (last year): 25</desc>
+        <desc id="descId">Total Stars Earned: 8, Total Commits  (last year) : 1561, Total PRs: 421, Total Issues: 36, Contributed to (last year): 26</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 88.65401308248923;
+        stroke-dashoffset: 88.43290004174756;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >420</text>
+      >421</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >35</text>
+      >36</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >25</text>
+      >26</text>
     </g>
   </g>
     </svg>
